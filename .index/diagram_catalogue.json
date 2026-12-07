@@ -1,0 +1,132 @@
+[
+  {
+    "artifact_id": "DIAG-001",
+    "file_path": "images/diagrams/ns-200_layout.png",
+    "title": "NS-200 panel reference layout",
+    "equipment_model": "NS-200",
+    "related_codes": [
+      "A-17",
+      "A-18",
+      "A-71"
+    ],
+    "related_sections": [
+      "EM-02",
+      "EM-03",
+      "EM-04",
+      "EM-08",
+      "TG-02",
+      "TG-03",
+      "TG-07"
+    ],
+    "subsystems": [
+      "environmental/cooling"
+    ],
+    "fields_labelled": [
+      "model label",
+      "warning field",
+      "measured value",
+      "status/advisory indicator"
+    ],
+    "tags": [
+      "layout",
+      "panel",
+      "reference",
+      "temperature"
+    ],
+    "summary": "NS-200 panel layout showing model label, warning field, measured value and advisory indicator",
+    "ocr_labels": [
+      "NS-200 | PANEL REFERENCE",
+      "Fictional training diagram - not an operating instruction",
+      "Model label ~ NS-200",
+      "Warning field | WARNING: --",
+      "TEMPERATURE Measured value",
+      "Status indicator 9 ADVISORY",
+      "DIAG-001 | Reference only | Revision 1.0"
+    ],
+    "caveat": "Reference diagram only; does not depict current site conditions (TG-07)."
+  },
+  {
+    "artifact_id": "DIAG-002",
+    "file_path": "images/diagrams/ns-220_layout.png",
+    "title": "NS-220 panel reference layout",
+    "equipment_model": "NS-220",
+    "related_codes": [
+      "A-17",
+      "H-08"
+    ],
+    "related_sections": [
+      "EM-05",
+      "EM-06",
+      "EM-08",
+      "TG-04",
+      "TG-07"
+    ],
+    "subsystems": [
+      "environmental/humidity"
+    ],
+    "fields_labelled": [
+      "model label",
+      "warning field",
+      "measured value",
+      "status/advisory indicator"
+    ],
+    "tags": [
+      "layout",
+      "panel",
+      "reference",
+      "humidity"
+    ],
+    "summary": "NS-220 panel layout showing model label, warning field, measured value and advisory indicator",
+    "ocr_labels": [
+      "NS-220 | PANEL REFERENCE",
+      "Fictional training diagram - not an operating instruction",
+      "Model label ~ NS-220",
+      "Warning field | WARNING: --",
+      "HUMIDITY Measured value",
+      "Status indicator 9 ADVISORY",
+      "DIAG-002 | Reference only | Revision 1.0"
+    ],
+    "caveat": "Reference diagram only; does not depict current site conditions (TG-07)."
+  },
+  {
+    "artifact_id": "DIAG-003",
+    "file_path": "images/diagrams/gl-100_layout.png",
+    "title": "GL-100 panel reference layout",
+    "equipment_model": "GL-100",
+    "related_codes": [
+      "P-04"
+    ],
+    "related_sections": [
+      "EM-07",
+      "EM-08",
+      "TG-05",
+      "TG-07"
+    ],
+    "subsystems": [
+      "power supply monitoring"
+    ],
+    "fields_labelled": [
+      "model label",
+      "warning field",
+      "measured value",
+      "status/advisory indicator"
+    ],
+    "tags": [
+      "layout",
+      "panel",
+      "reference",
+      "supply status"
+    ],
+    "summary": "GL-100 panel layout showing model label, warning field, measured value and advisory indicator",
+    "ocr_labels": [
+      "GL-100 | PANEL REFERENCE",
+      "Fictional training diagram - not an operating instruction",
+      "Model label - GL-100",
+      "Warning field | WARNING: --",
+      "SUPPLY STATUS Measured value",
+      "Status indicator 9 ADVISORY",
+      "DIAG-003 | Reference only | Revision 1.0"
+    ],
+    "caveat": "Reference diagram only; does not depict current site conditions (TG-07)."
+  }
+]

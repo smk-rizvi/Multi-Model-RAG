@@ -1,0 +1,207 @@
+{
+ "b51343c8871c7b37e644bea35c0ff7f526390aaa|": {
+  "image_id": "PANEL-001",
+  "file_path": "images/panels/panel_001.png",
+  "category": "field_panel_observation",
+  "visible_model": "NS-200",
+  "visible_warning_code": "A-17",
+  "code_ocr_votes": {
+   "A-17": 4
+  },
+  "measured_field": "TEMP",
+  "visible_measured_value": "48 C",
+  "advisory_indicator_lit_amber": true,
+  "reported_site_on_image": "LHR-045",
+  "panel_label": "PANEL-001",
+  "ocr_lines": [
+   "SIMULATED FIELD CAPTURE | PANEL-001",
+   "NORTHSTAR NS-200",
+   "WARNING",
+   "TEMP: 48 C",
+   "@ avvisory",
+   "Reported site: LHR-045 | Fictional visual evidence"
+  ],
+  "ocr_issues": [],
+  "note": "Visible text at capture time only; not live telemetry and not a diagnosis (EM-08, SOP-08)."
+ },
+ "b51343c8871c7b37e644bea35c0ff7f526390aaa|A-17,A-18,A-71,H-08,P-04": {
+  "image_id": "PANEL-001",
+  "file_path": "images/panels/panel_001.png",
+  "category": "field_panel_observation",
+  "visible_model": "NS-200",
+  "visible_warning_code": "A-17",
+  "code_ocr_votes": {
+   "A-17": 4
+  },
+  "measured_field": "TEMP",
+  "visible_measured_value": "48 C",
+  "advisory_indicator_lit_amber": true,
+  "reported_site_on_image": "LHR-045",
+  "panel_label": "PANEL-001",
+  "ocr_lines": [
+   "SIMULATED FIELD CAPTURE | PANEL-001",
+   "NORTHSTAR NS-200",
+   "WARNING",
+   "TEMP: 48 C",
+   "@ avvisory",
+   "Reported site: LHR-045 | Fictional visual evidence"
+  ],
+  "ocr_issues": [],
+  "note": "Visible text at capture time only; not live telemetry and not a diagnosis (EM-08, SOP-08)."
+ },
+ "34579d7c908a04d94f4010e66c986e3249929371|A-17,A-18,A-71,H-08,P-04": {
+  "image_id": "PANEL-002",
+  "file_path": "images/panels/panel_002.png",
+  "category": "field_panel_observation",
+  "visible_model": "NS-200",
+  "visible_warning_code": "A-71",
+  "code_ocr_votes": {
+   "A-71": 2
+  },
+  "measured_field": "TEMP",
+  "visible_measured_value": "blank/dashed (no reading displayed)",
+  "advisory_indicator_lit_amber": true,
+  "reported_site_on_image": "LHR-045",
+  "panel_label": "PANEL-002",
+  "ocr_lines": [
+   "SIMULATED FIELD CAPTURE | PANEL-002",
+   "NORTHSTAR NS-200",
+   "WARNING",
+   "TEMP: - -",
+   "@ avvisory",
+   "Reported site: LHR-045 | Fictional visual evidence"
+  ],
+  "ocr_issues": [],
+  "note": "Visible text at capture time only; not live telemetry and not a diagnosis (EM-08, SOP-08)."
+ },
+ "ca50058c1718cd26e02940fbbe85d517d2243700|A-17,A-18,A-71,H-08,P-04": {
+  "image_id": "PANEL-003",
+  "file_path": "images/panels/panel_003.png",
+  "category": "field_panel_observation",
+  "visible_model": "NS-220",
+  "visible_warning_code": "A-17",
+  "code_ocr_votes": {
+   "A-17": 4
+  },
+  "measured_field": "HUMIDITY",
+  "visible_measured_value": "79 %RH",
+  "advisory_indicator_lit_amber": true,
+  "reported_site_on_image": "LHR-071",
+  "panel_label": "PANEL-003",
+  "ocr_lines": [
+   "SIMULATED FIELD CAPTURE | PANEL-003",
+   "NORTHSTAR NS-220",
+   "WARNING",
+   "HUMIDITY: 79 %RH",
+   "@ avvisory",
+   "Reported site: LHR-071 | Fictional visual evidence"
+  ],
+  "ocr_issues": [],
+  "note": "Visible text at capture time only; not live telemetry and not a diagnosis (EM-08, SOP-08)."
+ },
+ "f5af15bd73edb45947c5d09f09fba9becb84bbaa|A-17,A-18,A-71,H-08,P-04": {
+  "image_id": "PANEL-004",
+  "file_path": "images/panels/panel_004.png",
+  "category": "field_panel_observation",
+  "visible_model": "GL-100",
+  "visible_warning_code": "P-04",
+  "code_ocr_votes": {
+   "P-04": 6
+  },
+  "measured_field": "SUPPLY",
+  "visible_measured_value": "ADVISORY",
+  "advisory_indicator_lit_amber": true,
+  "reported_site_on_image": "KHI-012",
+  "panel_label": "PANEL-004",
+  "ocr_lines": [
+   "SIMULATED FIELD CAPTURE | PANEL-004",
+   "GRIDLINE GL-100",
+   "WARNING",
+   "SUPPLY: ADVISORY",
+   "@ avvisory",
+   "Reported site: KHI-012 | Fictional visual evidence"
+  ],
+  "ocr_issues": [],
+  "note": "Visible text at capture time only; not live telemetry and not a diagnosis (EM-08, SOP-08)."
+ },
+ "8cbfbf57b02f3932cbde12fd469aeda15d91201c|A-17,A-18,A-71,H-08,P-04": {
+  "image_id": "PANEL-005",
+  "file_path": "images/panels/panel_005.png",
+  "category": "field_panel_observation",
+  "visible_model": "NS-200",
+  "visible_warning_code": "A-18",
+  "code_ocr_votes": {
+   "A-18": 6
+  },
+  "measured_field": "COOLING",
+  "visible_measured_value": "UNKNOWN",
+  "advisory_indicator_lit_amber": true,
+  "reported_site_on_image": "ISB-019",
+  "panel_label": "PANEL-005",
+  "ocr_lines": [
+   "SIMULATED FIELD CAPTURE | PANEL-005",
+   "NORTHSTAR NS-200",
+   "WARNING",
+   "COOLING: UNKNOWN",
+   "@ avvisory",
+   "Reported site: ISB-019 | Fictional visual evidence"
+  ],
+  "ocr_issues": [],
+  "note": "Visible text at capture time only; not live telemetry and not a diagnosis (EM-08, SOP-08)."
+ },
+ "1ed0d8af6f47ca8d726594289b2b5d4c8f852e25|A-17,A-18,A-71,H-08,P-04": {
+  "image_id": "PANEL-006",
+  "file_path": "images/panels/panel_006.png",
+  "category": "field_panel_observation",
+  "visible_model": "NS-220",
+  "visible_warning_code": "A-17",
+  "code_ocr_votes": {
+   "A-17": 4
+  },
+  "measured_field": "HUMIDITY",
+  "visible_measured_value": "77 %RH",
+  "advisory_indicator_lit_amber": true,
+  "reported_site_on_image": "LHR-045",
+  "panel_label": "PANEL-006",
+  "ocr_lines": [
+   "SIMULATED FIELD CAPTURE | PANEL-006",
+   "NORTHSTAR NS-220",
+   "WARNING",
+   "HUMIDITY: 7/7 %RH",
+   "@ avvisory",
+   "Reported site: LHR-045 | Fictional visual evidence"
+  ],
+  "ocr_issues": [],
+  "note": "Visible text at capture time only; not live telemetry and not a diagnosis (EM-08, SOP-08)."
+ },
+ "e99269c3392313e7b21956e4fe2d19a8d9f67f0f|": {
+  "image_id": "UPLOAD:upload_742e0e1760.png",
+  "file_path": "images/uploads/upload_742e0e1760.png",
+  "category": "field_panel_observation",
+  "visible_model": null,
+  "visible_warning_code": null,
+  "code_ocr_votes": {},
+  "measured_field": null,
+  "visible_measured_value": null,
+  "advisory_indicator_lit_amber": false,
+  "reported_site_on_image": null,
+  "panel_label": null,
+  "ocr_lines": [
+   "JazzWorld | Billing activity",
+   "Fictional customer screenshot | Training only",
+   "Customer reference TRAIN-0042",
+   "Transaction date 26 Nov 2026",
+   "Bundle code RB-7D-1GB",
+   "Destination Dubai, UAE",
+   "Transaction reference TRN-2601",
+   "Payment status Charged",
+   "Amount charged PKR 1,500",
+   "This screenshot does not establish live account or refund status."
+  ],
+  "ocr_issues": [
+   "Warning code unreadable by OCR; ask for a clearer photo or the explicit code.",
+   "Model label unreadable."
+  ],
+  "note": "Visible text at capture time only; not live telemetry and not a diagnosis (EM-08, SOP-08)."
+ }
+}
